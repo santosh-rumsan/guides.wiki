@@ -18,4 +18,4 @@ RUN echo "cron.database_name='your_db_name'" >> /usr/share/postgresql/postgresql
 
 ***
 Reference:\
-`https://stackoverflow.com/questions/61582682/installing-and-using-pg-cron-extension-on-postgres-running-inside-of-docker-cont`
+https://stackoverflow.com/questions/61582682/installing-and-using-pg-cron-extension-on-postgres-running-inside-of-docker-cont
